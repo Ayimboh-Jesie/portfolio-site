@@ -1,0 +1,262 @@
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: #0f172a;
+    color: #e5e7eb;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+a { 
+    text-decoration: none;
+    color: inherit;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(2, 6, 23, 0.95);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    border-bottom: 1px solid #1e293b;
+}
+
+.logo { 
+    font-size: 26px;
+    font-weight: bold;
+    color: #22c55e;
+}
+
+.menu-btn { 
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+nav ul { 
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav li { 
+    cursor: pointer;
+    font-weight: 500;
+    color: #cbd5f5;
+    transition: color 0.3s;
+}
+
+nav li:hover,
+nav li.active { 
+    color: #22c55e;
+}
+
+.home {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.home-text {
+    max-width: 600px;
+    text-align: center;
+}
+
+.home-text h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+    color: #22c55e;
+}
+
+.home-text p {
+    font-size: 18px;
+    color: #94a3b8;
+}
+
+.home-img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 5px solid #22c55e;
+    padding: 8px;
+    box-shadow: 0 0 40px rgba(34, 197, 94, 0.5);
+}
+
+.home-img img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+.page-section {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.page-section h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #22c55e;
+    text-align: center;
+}
+
+.page-section p {
+    max-width: 800px;
+    margin: 0 auto 25px auto;
+    color: #94a3b8;
+    line-height: 1.7;
+    text-align: center;
+}
+
+
+.experience-list,
+.skills-list {
+    list-style: none;
+    max-width: 800px;
+    margin: 20px auto;
+    padding-left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.experience-list li::before {
+    content: "\2666";
+    color: #22c55e;
+    margin-right: 10px;
+}
+.skills-list li::before {
+    content: "\2713";
+    color: #22c55e;
+    margin-right: 10px;
+}
+
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+    transition: all 0.3s;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(34, 197, 94, 0.5);
+    border-color: #22c55e;
+}
+
+.card h3 {
+    color: #22c55e;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #cbd5f5;
+    font-size: 15px;
+}
+
+.cert-img {
+    width: 100%;
+    max-width: 180px;
+    height: 120px;
+    display: block;
+    margin: 0 auto 15px auto;
+    border-radius: 10px;
+    border: 2px solid #22c55e;
+    object-fit: cover;
+}
+
+.education-table {
+    width: 100%;
+    border-collapse: collapse;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.education-table th,
+.education-table td {
+    border: 1px solid #334155;
+    padding: 12px;
+    text-align: center;
+}
+
+.education-table th {
+    background-color: #0f172a;
+    color: #22c55e;
+    font-size: 16px;
+}
+
+
+.page-section strong {
+    color: #22c55e;
+}
+
+.page-section a {
+    color: #22c55e;
+}
+
+@media (max-width: 900px) {
+    .home {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .menu-btn {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        position: absolute;
+        top: 65px;
+        right: 0;
+        background: #020617;
+        width: 220px;
+        display: none;
+        padding: 20px;
+        border-left: 1px solid #1e293b;
+    }
+
+    nav ul.open {
+        display: flex;
+    }
+}
+
+@media (max-width: 480px) {
+    .home-text h1 {
+        font-size: 36px;
+    }
+
+    .home-img {
+        width: 200px;
+        height: 200px;
+    }
+}
